@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://alkobar35.github.io/alkodostavka/sitemap.xml
